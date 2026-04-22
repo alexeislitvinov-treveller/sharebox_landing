@@ -1,0 +1,166 @@
+Build a beautiful, simple, modern one-page landing website for my startup called ShareBox.
+
+PROJECT CONTEXT
+ShareBox is a peer-to-peer sharing platform where people can borrow, rent out, and request personal items locally instead of buying new ones. The platform helps people save money, earn from unused things, and reduce waste.
+
+The site should feel like a “business card website” for an early-stage startup:
+- simple
+- elegant
+- startup-like
+- trustworthy
+- clean
+- light and modern
+- visually inspired by the attached MVP screenshots
+
+DESIGN DIRECTION
+Use the screenshots as visual inspiration:
+- clean white / very light grey background
+- light green / mint green as main accent color
+- secondary accent: soft purple
+- rounded buttons and cards
+- lots of whitespace
+- modern SaaS / startup feeling
+- friendly, minimal, premium UI
+- subtle shadows
+- soft gradients are okay, but keep it clean
+- layout should feel similar to a polished product landing page, not a corporate website
+
+BRAND
+Name: ShareBox
+Tagline: Share more. Waste less.
+
+MAIN GOAL OF WEBSITE
+The page should introduce the concept clearly and make people want to:
+- learn about the product
+- join the waitlist / contact us
+- trust the idea
+- understand the main value proposition quickly
+
+STRUCTURE OF THE PAGE
+
+1. HERO SECTION
+Include:
+- ShareBox logo text in top-left
+- simple navigation links: About, How it Works, Benefits, Contact
+- CTA buttons: “Join Waitlist” and “See How It Works”
+
+Hero headline:
+“You don’t need to buy it. Just rent it.”
+Subheadline:
+“Borrow what you need. Earn from what you own. A local sharing platform for smarter, cheaper, more sustainable living.”
+
+Add a visual mockup area on the right side:
+- either use placeholder product cards / device mockup / abstract UI-inspired composition
+- it should visually echo the MVP screenshots:
+  - green buttons
+  - rounded cards
+  - request cards
+  - item listings
+  - search UI feel
+
+2. PROBLEM / IDEA SECTION
+Title:
+“So much owned, so little shared”
+Short text:
+“Millions of useful items sit unused in homes while others nearby need them for a day, a weekend, or a project. ShareBox makes local access easy.”
+
+Add 3 short problem cards:
+- Buying things for one-time use is expensive
+- Useful items sit idle in storage
+- There is no simple trusted way to borrow nearby
+
+3. HOW SHAREBOX WORKS
+Title:
+“How it works”
+Show 4 simple steps in nice cards with icons:
+- Search nearby items
+- Borrow or rent from verified users
+- Request an item if it’s not listed
+- Pick up, get delivery, or use lockers
+
+Important: highlight the unique “request” mechanic:
+“If you can’t find what you need, post a request and nearby users can respond.”
+
+4. WHY PEOPLE LOVE IT
+Title:
+“Why ShareBox”
+Make 4 benefit cards:
+- Save money
+- Earn from unused things
+- Access instead of ownership
+- Reduce waste and overconsumption
+
+5. TRUST / FEATURES SECTION
+Title:
+“Built for trust”
+Short feature list or icon row:
+- Verified users
+- Ratings & reviews
+- Insurance options
+- Secure data handling
+- Customer support
+- Smart notifications
+
+6. LOCAL / COMMUNITY ANGLE
+Title:
+“Made for local communities”
+Text:
+“ShareBox connects neighbors, households, and small local businesses into one trusted sharing network.”
+
+Could include a simple Tallinn / map-inspired visual block or local-community graphic style.
+
+7. FINAL CTA SECTION
+Headline:
+“Ready to share more and waste less?”
+Text:
+“Join the early community and follow ShareBox as we launch.”
+Buttons:
+- Join Waitlist
+- Contact Us
+
+8. FOOTER
+Include:
+- ShareBox
+- Share more. Waste less.
+- simple email placeholder
+- social links placeholders
+- copyright line
+
+TECH REQUIREMENTS
+- Build as a single-page responsive website
+- Mobile-friendly
+- Smooth scrolling navigation
+- Use modern semantic HTML structure
+- Use React if convenient, otherwise clean HTML/CSS/JS
+- Prefer Tailwind CSS if available
+- Make it look polished and production-ready
+- Use placeholder images / abstract UI blocks if real product images are not available
+- Add subtle animations on scroll or hover, but keep them tasteful and light
+- No clutter, no heavy marketing jargon
+
+VISUAL STYLE DETAILS
+- Accent color: light mint green
+- Secondary accent: soft purple
+- Typography: bold, modern, friendly sans serif
+- Large headline typography
+- Rounded corners everywhere
+- Card-based sections
+- Inspired by modern startup product sites
+- Make it feel consistent with the uploaded MVP screenshots
+
+OPTIONAL NICE TOUCHES
+- mock “search bar” in the hero
+- small item cards inspired by the MVP
+- request card UI inspired by the screenshots
+- soft floating shapes or gradients in the hero
+- small badges like “Local”, “Trusted”, “Sustainable”
+
+CONTENT TONE
+- short
+- clear
+- optimistic
+- modern
+- human
+- startup pitch style
+
+Please generate the full website code and make the design visually strong, minimal, and attractive.
